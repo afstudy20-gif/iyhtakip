@@ -1,0 +1,16 @@
+{
+  "name": "iyhtakip",
+  "version": "0.1.0",
+  "description": "Isyeri hekimligi personel asi ve periyodik kontrol takip uygulamasi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "start": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

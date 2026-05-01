@@ -1,0 +1,65 @@
+
+> iyhtakip@0.1.0 dev
+> vite --host 127.0.0.1
+
+Port 5173 is in use, trying another one...
+
+  VITE v5.4.21  ready in 128 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+9:20:12 AM [vite] page reload src/app.js
+9:27:57 AM [vite] page reload src/app.js
+9:27:59 AM [vite] page reload src/app.js
+9:28:01 AM [vite] page reload src/app.js
+9:28:20 AM [vite] page reload src/app.js
+9:28:24 AM [vite] page reload src/app.js
+9:28:42 AM [vite] page reload src/app.js
+9:31:05 AM [vite] page reload src/app.js
+10:15:44 AM [vite] page reload src/app.js
+10:15:48 AM [vite] page reload src/app.js
+10:22:26 AM [vite] page reload src/app.js
+10:22:28 AM [vite] page reload src/app.js
+10:26:04 AM [vite] page reload src/app.js
+10:26:16 AM [vite] page reload src/app.js
+10:26:24 AM [vite] page reload src/app.js
+10:26:45 AM [vite] page reload src/app.js
+10:26:48 AM [vite] page reload src/app.js
+10:29:51 AM [vite] page reload src/app.js
+10:29:55 AM [vite] page reload src/app.js
+10:29:57 AM [vite] page reload src/app.js
+10:29:59 AM [vite] page reload src/app.js
+10:30:12 AM [vite] page reload src/app.js
+10:30:12 AM [vite] page reload src/app.js
+10:34:13 AM [vite] hmr update /src/styles.css, /src/styles.css?direct
+10:36:46 AM [vite] hmr update /src/styles.css, /src/styles.css?direct
+10:38:49 AM [vite] hmr update /src/styles.css, /src/styles.css?direct
+10:39:40 AM [vite] page reload src/app.js
+10:39:42 AM [vite] page reload src/app.js
+10:39:44 AM [vite] page reload src/app.js
+10:39:45 AM [vite] page reload src/app.js
+10:39:47 AM [vite] page reload src/app.js
+10:39:49 AM [vite] page reload src/app.js
+10:39:51 AM [vite] page reload src/app.js
+11:14:17 AM [vite] page reload src/app.js
+11:14:18 AM [vite] page reload src/app.js
+11:27:44 AM [vite] hmr update /src/styles.css, /src/styles.css?direct
+12:03:47 PM [vite] page reload src/app.js
+12:06:54 PM [vite] page reload src/app.js
+12:06:56 PM [vite] page reload src/app.js
+12:07:09 PM [vite] page reload src/app.js
+12:08:14 PM [vite] page reload src/app.js
+12:08:24 PM [vite] page reload src/app.js
+12:08:26 PM [vite] page reload src/app.js
+12:11:38 PM [vite] page reload src/app.js
+12:16:24 PM [vite] page reload src/app.js
+12:16:25 PM [vite] page reload src/app.js
+12:16:27 PM [vite] page reload src/app.js
+12:17:17 PM [vite] page reload src/app.js
+12:20:48 PM [vite] hmr update /src/styles.css, /src/styles.css?direct
+12:22:24 PM [vite] hmr update /src/styles.css, /src/styles.css?direct
+12:24:25 PM [vite] page reload src/app.js
+12:24:27 PM [vite] page reload src/app.js
+mr update /src/styles.css?direct
+12:22:24 PM [vite] hmr update /src/styles.css?direct
+12:24:25 PM [vite] page reload src/app.js
+12:24:27 PM [vite] page reload src/app.js
